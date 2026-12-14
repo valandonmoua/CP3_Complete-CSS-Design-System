@@ -174,3 +174,7 @@ button:hover {
 footer {
   text-align: center;
 }
+
+fieldset, input, select, textarea, button {
+  border-radius: 8px;
+}
