@@ -68,6 +68,7 @@ img {
   max-width: 100%;
   height: auto;
   border-radius: 10px;
+  box-shadow: 3px 3px 8px gray;
 }
 
 /* Keyboard access */
@@ -163,4 +164,9 @@ button {
   padding: 0.5rem 1rem;
   border: none;
   cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--gold);
+  color: var(--green);
 }
