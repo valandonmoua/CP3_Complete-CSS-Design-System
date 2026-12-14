@@ -109,6 +109,7 @@ nav a {
   padding: 0.5rem 0.75rem;
   color: var(--white);
   text-decoration: none;
+  border-radius: 8px;
 }
 
 nav a[aria-current="page"] {
@@ -128,7 +129,11 @@ nav a:focus-visible {
 /* Trail stops */
 table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--green);
   overflow-wrap: anywhere;
 }
 
