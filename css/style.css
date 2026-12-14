@@ -170,3 +170,7 @@ button:hover {
   background-color: var(--gold);
   color: var(--green);
 }
+
+footer {
+  text-align: center;
+}
